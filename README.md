@@ -116,6 +116,7 @@ shared [conformance vectors](conformance/README.md).
 | Go | `Corobs.Go/` | Go modules | `go test` |
 | Swift | `Corobs.Swift/` | SwiftPM | Swift Testing |
 | Julia | `Corobs.Julia/` | Pkg | `Test` stdlib |
+| Kotlin | `Corobs.Kotlin/` | Gradle | JUnit 5 |
 
 ```
 pwsh ./build.ps1 -Profile Rust -Test     # one language, built and tested

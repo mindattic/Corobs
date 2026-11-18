@@ -7,7 +7,7 @@
     ./build.ps1 -Profile Vectors     # regenerate conformance/vectors.json from the C# reference
 #>
 param(
-    [ValidateSet('Csharp', 'Python', 'Cpp', 'Java', 'Rust', 'TypeScript', 'Go', 'Swift', 'Julia', 'Vectors', 'All')]
+    [ValidateSet('Csharp', 'Python', 'Cpp', 'Java', 'Rust', 'TypeScript', 'Go', 'Swift', 'Julia', 'Kotlin', 'Vectors', 'All')]
     [string]$Profile = 'All',
     [switch]$Test
 )
@@ -58,6 +58,7 @@ $profiles = [ordered]@{
     Go         = { Step 'Corobs.Go' { go build ./...; if (!$LASTEXITCODE) { go vet ./... } } { go test ./... } }
     Swift      = { Use-SwiftEnv; Step 'Corobs.Swift' { swift build --build-tests @swiftFlags } { swift test @swiftFlags } }
     Julia      = { Step 'Corobs.Julia' { julia --project=. -e 'using Pkg; Pkg.instantiate(); Pkg.precompile()' } { julia --project=. -e 'using Pkg; Pkg.test()' } }
+    Kotlin     = { $gradlew = if ($onWindows) { '.\gradlew.bat' } else { './gradlew' }; Step 'Corobs.Kotlin' { & $gradlew build -x test } { & $gradlew test } }
 }
 
 $run = if ($Profile -eq 'All') { $profiles.Keys | Where-Object { $_ -ne 'Vectors' } } else { @($Profile) }

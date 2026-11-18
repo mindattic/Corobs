@@ -34,7 +34,7 @@ not add a second copy under a provider-specific command folder.
   The default build compiles the fix and the test passes. `dotnet test -p:CorobsBugs=SYMBOL`
   compiles the old code and the same test must fail. That failure is the empirical proof.
 - **One reference, many ports.** `Corobs.Csharp/` is the reference implementation; `Corobs.<Lang>/`
-  folders are ports of it (Python, Cpp, Java, Rust, TypeScript, Go, Swift, Julia). A port
+  folders are ports of it (Python, Cpp, Java, Rust, TypeScript, Go, Swift, Julia, Kotlin). A port
   reproduces the reference bit for bit and proves it against `conformance/vectors.json`
   (`conformance/README.md` lists the traps). Behaviour changes land in C# first, then
   `build.ps1 -Profile Vectors` regenerates the vectors in the same commit, then each port follows.

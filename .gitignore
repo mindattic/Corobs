@@ -16,6 +16,7 @@ target/
 node_modules/
 dist/
 .build/
+.gradle/
 __pycache__/
 *.egg-info/
 .pytest_cache/

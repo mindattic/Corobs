@@ -39,3 +39,4 @@ _Nothing recorded yet._
 | COR-T16 | 2026-11-05 | feature | open | Port Corobs to Swift (Corobs.Swift): full library, Swift Testing via SwiftPM unit tests, passes conformance/vectors.json bit-for-bit | — |
 | COR-T17 | 2026-11-05 | feature | open | Port Corobs to Julia (Corobs.Julia): full library, Test stdlib via Pkg unit tests, passes conformance/vectors.json bit-for-bit | — |
 | COR-T18 | 2026-11-10 | chore | closed | Crash recovery: commit the command-catalog sync (.agent/commands/*.md) and regenerated docs/USER_STORIES.md left uncommitted by the session crash | — |
+| COR-T19 | 2026-11-17 | feature | closed | Port Corobs to Kotlin: dependency-free JVM module on the book's invariants, bit-exact conformance against conformance/vectors.json | — |
