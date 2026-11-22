@@ -40,3 +40,36 @@ _Nothing recorded yet._
 | COR-T17 | 2026-11-05 | feature | open | Port Corobs to Julia (Corobs.Julia): full library, Test stdlib via Pkg unit tests, passes conformance/vectors.json bit-for-bit | — |
 | COR-T18 | 2026-11-10 | chore | closed | Crash recovery: commit the command-catalog sync (.agent/commands/*.md) and regenerated docs/USER_STORIES.md left uncommitted by the session crash | — |
 | COR-T19 | 2026-11-17 | feature | closed | Port Corobs to Kotlin: dependency-free JVM module on the book's invariants, bit-exact conformance against conformance/vectors.json | — |
+| COR-T20 | 2026-11-22 | feature | open | Create Corobs.Python project with pytest setup and port the core Corobs primitives from Corobs.Csharp, zero runtime dependencies, fixed behaviour only | — |
+| COR-T21 | 2026-11-22 | feature | open | Create Corobs.C++ project with GoogleTest via CMake setup and port the core Corobs primitives from Corobs.Csharp, zero runtime dependencies, fixed behaviour only | — |
+| COR-T22 | 2026-11-22 | feature | open | Create Corobs.Rust project with cargo test setup and port the core Corobs primitives from Corobs.Csharp, zero runtime dependencies, fixed behaviour only | — |
+| COR-T23 | 2026-11-22 | feature | open | Create Corobs.TypeScript project with Vitest setup and port the core Corobs primitives from Corobs.Csharp, zero runtime dependencies, fixed behaviour only | — |
+| COR-T24 | 2026-11-22 | feature | open | Create Corobs.Julia project with Test stdlib via Pkg setup and port the core Corobs primitives from Corobs.Csharp, zero runtime dependencies, fixed behaviour only | — |
+| COR-T25 | 2026-11-22 | feature | open | Create Corobs.Java project with JUnit 5 via Maven setup and port the core Corobs primitives from Corobs.Csharp, zero runtime dependencies, fixed behaviour only | — |
+| COR-T26 | 2026-11-22 | feature | open | Port the rest of the Corobs library (including transcendental stats) from Corobs.Csharp to Java | — |
+| COR-T27 | 2026-11-22 | feature | open | Port the Corobs.Tests unit tests and the Corobs.Tests/Bugs invariant tests to Java (JUnit 5 via Maven) plus a purity test that the library has no runtime dependencies | — |
+| COR-T28 | 2026-11-22 | feature | open | Add a Java test that runs conformance/vectors.json: bit-for-bit match, 1e-12 relative for transcendental stats; fix any mismatches | — |
+| COR-T29 | 2026-11-22 | feature | open | Create Corobs.Go project with go test setup and port the core Corobs primitives from Corobs.Csharp, zero runtime dependencies, fixed behaviour only | — |
+| COR-T30 | 2026-11-22 | feature | open | Port the rest of the Corobs library (including transcendental stats) from Corobs.Csharp to Go | — |
+| COR-T31 | 2026-11-22 | feature | open | Port the Corobs.Tests unit tests and the Corobs.Tests/Bugs invariant tests to Go (go test) plus a purity test that the library has no runtime dependencies | — |
+| COR-T32 | 2026-11-22 | feature | open | Add a Go test that runs conformance/vectors.json: bit-for-bit match, 1e-12 relative for transcendental stats; fix any mismatches | — |
+| COR-T33 | 2026-11-22 | feature | open | Port the rest of the Corobs library (including transcendental stats) from Corobs.Csharp to Python | — |
+| COR-T34 | 2026-11-22 | feature | open | Port the Corobs.Tests unit tests and the Corobs.Tests/Bugs invariant tests to Python (pytest) plus a purity test that the library has no runtime dependencies | — |
+| COR-T35 | 2026-11-22 | feature | open | Add a Python test that runs conformance/vectors.json: bit-for-bit match, 1e-12 relative for transcendental stats; fix any mismatches | — |
+| COR-T36 | 2026-11-22 | feature | open | Port the rest of the Corobs library (including transcendental stats) from Corobs.Csharp to C++ | — |
+| COR-T37 | 2026-11-22 | feature | open | Port the Corobs.Tests unit tests and the Corobs.Tests/Bugs invariant tests to C++ (GoogleTest via CMake) plus a purity test that the library has no runtime dependencies | — |
+| COR-T38 | 2026-11-22 | feature | open | Add a C++ test that runs conformance/vectors.json: bit-for-bit match, 1e-12 relative for transcendental stats; fix any mismatches | — |
+| COR-T39 | 2026-11-22 | feature | open | Port the rest of the Corobs library (including transcendental stats) from Corobs.Csharp to Rust | — |
+| COR-T40 | 2026-11-22 | feature | open | Port the Corobs.Tests unit tests and the Corobs.Tests/Bugs invariant tests to Rust (cargo test) plus a purity test that the library has no runtime dependencies | — |
+| COR-T41 | 2026-11-22 | feature | open | Add a Rust test that runs conformance/vectors.json: bit-for-bit match, 1e-12 relative for transcendental stats; fix any mismatches | — |
+| COR-T42 | 2026-11-22 | feature | open | Port the rest of the Corobs library (including transcendental stats) from Corobs.Csharp to TypeScript | — |
+| COR-T43 | 2026-11-22 | feature | open | Port the Corobs.Tests unit tests and the Corobs.Tests/Bugs invariant tests to TypeScript (Vitest) plus a purity test that the library has no runtime dependencies | — |
+| COR-T44 | 2026-11-22 | feature | open | Add a TypeScript test that runs conformance/vectors.json: bit-for-bit match, 1e-12 relative for transcendental stats; fix any mismatches | — |
+| COR-T45 | 2026-11-22 | feature | open | Create Corobs.Swift project with Swift Testing via SwiftPM setup and port the core Corobs primitives from Corobs.Csharp, zero runtime dependencies, fixed behaviour only | — |
+| COR-T46 | 2026-11-22 | feature | open | Port the rest of the Corobs library (including transcendental stats) from Corobs.Csharp to Swift | — |
+| COR-T47 | 2026-11-22 | feature | open | Port the Corobs.Tests unit tests and the Corobs.Tests/Bugs invariant tests to Swift (Swift Testing via SwiftPM) plus a purity test that the library has no runtime dependencies | — |
+| COR-T48 | 2026-11-22 | feature | open | Add a Swift test that runs conformance/vectors.json: bit-for-bit match, 1e-12 relative for transcendental stats; fix any mismatches | — |
+| COR-T49 | 2026-11-22 | feature | open | Port the rest of the Corobs library (including transcendental stats) from Corobs.Csharp to Julia | — |
+| COR-T50 | 2026-11-22 | feature | open | Port the Corobs.Tests unit tests and the Corobs.Tests/Bugs invariant tests to Julia (Test stdlib via Pkg) plus a purity test that the library has no runtime dependencies | — |
+| COR-T51 | 2026-11-22 | feature | open | Add a Julia test that runs conformance/vectors.json: bit-for-bit match, 1e-12 relative for transcendental stats; fix any mismatches | — |
+| COR-T52 | 2026-11-22 | docs | closed | 2026-11-22 morning | — |
