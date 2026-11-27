@@ -74,7 +74,7 @@ _Nothing recorded yet._
 | COR-T51 | 2026-11-22 | feature | closed | Add a Julia test that runs conformance/vectors.json: bit-for-bit match, 1e-12 relative for transcendental stats; fix any mismatches | already done: 62d51a2 |
 | COR-T52 | 2026-11-22 | docs | closed | 2026-11-22 morning | — |
 | COR-T53 | 2026-11-24 | fix | wont-do | Hunt the whole repo for real bugs with no time limit and fix every confirmed one | portfolio reset: open-ended sweep, not a finish-line task; real bugs are filed one by one as fix tickets under the bug policy |
-| COR-T54 | 2026-11-27 | chore | open | Portfolio reset (MAT-T324): release charter (docs/RELEASE.md, one milestone), bible, and triage of every open ticket into epic>feature>task for: Corobs | — |
+| COR-T54 | 2026-11-27 | chore | closed | Portfolio reset (MAT-T324): release charter (docs/RELEASE.md, one milestone), bible, and triage of every open ticket into epic>feature>task for: Corobs | 702066c |
 | COR-T55 | 2026-11-27 | feature | open | Prove every language profile green and bit-for-bit conformant with the C# reference on main | — |
 | COR-T56 | 2026-11-27 | feature | open | Version 1.0.0 everywhere, changelog and tag that freeze the behaviour consumers rely on | — |
 | COR-T57 | 2026-11-27 | feature | open | Every build.ps1 profile builds and passes its tests on main | — |
