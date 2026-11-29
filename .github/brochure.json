@@ -1,0 +1,61 @@
+{
+  "$schema": "https://raw.githubusercontent.com/mindattic/MindAttic.Agency/main/shared/brochure/brochure.schema.json",
+  "kind": "library",
+  "tagline": "Give any catalog a geometry. Let proximity find the patterns.",
+  "summary": "Corobs is a pure, deterministic implementation of Dr. P. Nick Lawrence's Correlithm Object Technology: a C# reference library and bit-exact ports in nine more languages that mine patterns, rules and anomalies from the distances between points in a high-dimensional cube.",
+  "pitchTitle": "When two points land close, it was no accident",
+  "pitch": [
+    "Draw a few hundred random numbers between 0 and 1 and you have a point in a unit cube. Lawrence's central observation is that in high dimensions any two such points sit almost exactly the same distance apart: at 100 dimensions, 4.08 plus or minus 0.24. So when a new point lands close to a known one, the gap is noise and the closeness is information. Corobs is built on that fact.",
+    "Turn every thing in your catalog, whether characters, places, documents, sensors or people, into points, one per fact. Categories become random tokens, ranks and quantities become positions on string correlithm objects, map coordinates become planes, and a missing fact sits at the cube's midpoint carrying no bits. Then let the geometry speak: groups that sit far tighter than chance are truths nobody wrote down, rules link one pattern to another, and the members that break a confirmed rule are ranked for a human to check.",
+    "It is pure and deterministic by design. No I/O, no database, no network, no LLM client, and a test proves the library references nothing. The same seed and the same inputs give identical coordinates, cluster ids and hit ranks on any machine, in any of its ten languages. Corobs measures and ranks; confirming a pattern or accepting a rule stays your decision.",
+    "Every number in the code traces back to the book. Chapter, table and equation references in the source and tests point at *Correlithm Object Technology* (2004), and the book's own invariants run as tests in every port."
+  ],
+  "audience": [
+    { "title": "Developers curating large catalogs", "text": "Find hidden groupings, propose rules and get a ranked list of records that contradict them, in story bibles, wikis, inventories or reference data." },
+    { "title": "Anomaly and data-quality work", "text": "Surface the rare record that is simply not like the others, with graded rather than brittle matching and a measured number of bits behind every proximity." },
+    { "title": "Polyglot teams", "text": "Use the same algorithm with the same output from C#, Python, C++, Java, Rust, TypeScript, Go, Swift, Julia or Kotlin." },
+    { "title": "Researchers and students of the paradigm", "text": "Explore a faithful, citable implementation of correlithm objects, with the book's formulas checked as invariant tests." }
+  ],
+  "features": [
+    { "title": "The book's geometry, exact", "text": "`NCube` gives standard distance, its constant deviation, bits of information in a proximity, the probability of a close call and point capacity, straight from Table II-1 and Equations III-H, III-J and III-Q." },
+    { "title": "Point correlithm objects", "text": "`Correlithm` carries distance, centroid and superposition, so one state point can hold several tokens at once." },
+    { "title": "String correlithm objects", "text": "`StringCo` builds lines, rings and planes the way the book advises, so distance along a shape becomes distance in the cube while unrelated points stay at standard distance." },
+    { "title": "Converters for real data", "text": "Cardinal, ordinal, continuous (optionally wrapping) and planar converters turn categories, ranks, quantities and positions into points; missing values go to the midpoint." },
+    { "title": "Pattern mining", "text": "`PatternMiner` finds, per subspace, the groups that sit six standard deviations or more below standard distance: clusters far tighter than chance." },
+    { "title": "Rule mining and cueing", "text": "`RuleMiner` proposes `s.p >: t.q` rules with support; `Cue` ranks the members that satisfy a rule's source but miss its target, so fixes go where they matter most." },
+    { "title": "Bit-for-bit reproducible", "text": "`SeededPrng` is xoshiro256** under one seed, with labelled child streams per subspace and value, so a whole space rebuilds identically every time." },
+    { "title": "Built-in benchmarking", "text": "`Bench` measures hold-out recall, reach and cascade yield over abstract ids, so you can compare this approach against any other on the same ground truth." },
+    { "title": "Ten languages, one behaviour", "text": "Every port reproduces the C# reference exactly under the same seed, checked against shared conformance vectors, with no runtime dependencies in any of them." }
+  ],
+  "stepsTitle": "From a catalog to cues",
+  "steps": [
+    { "title": "Choose your plies", "text": "Pick a subspace for each kind of fact you hold: a faction, a tier, an age, a map position, a point in story time." },
+    { "title": "Convert to points", "text": "Each thing's facts become one point per ply through the matching converter; unknowns go to the midpoint." },
+    { "title": "Mine patterns and rules", "text": "Find the groups tighter than chance, then the rules that link a pattern on one ply to a pattern on another. A human confirms the true ones." },
+    { "title": "Follow the cues", "text": "Read the ranked contradictions, fix the record or the source, and rebuild. Fixes cascade and close hits nobody touched." }
+  ],
+  "quickstart": {
+    "title": "Build any language, or all of them",
+    "text": "One PowerShell script drives every profile: Csharp, Python, Cpp, Java, Rust, TypeScript, Go, Swift, Julia and Kotlin.",
+    "lang": "powershell",
+    "code": "git clone https://github.com/mindattic/Corobs.git\ncd Corobs\npwsh ./build.ps1 -Profile Csharp        # the reference library\npwsh ./build.ps1 -Profile Rust -Test    # one port, built and tested\npwsh ./build.ps1 -Profile All           # every language, built"
+  },
+  "stack": ["C#", ".NET 9 / 10", "Python", "C++20", "Java", "Rust", "TypeScript", "Go", "Swift", "Julia", "Kotlin"],
+  "ecosystem": {
+    "text": [
+      "Corobs is the family's measurement core: a library with no dependencies that any MindAttic program can reference to put proximity-based pattern, rule and anomaly mining over its own data. IdiotProof's evidence layer already references it from source.",
+      "By house rule the core implements the book and nothing more. Extensions, tuning and product adapters live in other repositories, so the behaviour consumers rely on stays fixed.",
+      "Correlithm Object Technology is the work of Dr. Patrick Nick Lawrence, set out in *Correlithm Object Technology* (Correlithm Publications, 2004, ISBN 0-9752761-1-5). Corobs is an independent implementation written from that published description and is not affiliated with or endorsed by Lawrence Technologies, LLC. If you build on it, cite the book."
+    ],
+    "related": [
+      { "name": "IdiotProof", "text": "Trading strategy builder whose evidence layer uses Corobs" }
+    ]
+  },
+  "status": {
+    "stage": "Feature-complete",
+    "headline": "All ten languages are built; 1.0 freezes the behaviour",
+    "text": "The C# reference and all nine ports exist, each with the book's invariant tests, a purity test and a bit-exact conformance test against the shared vectors. What remains is proving the full matrix green on main, regenerating the vectors with no diff, and setting version 1.0.0 and the release tag everywhere.",
+    "milestone": "Corobs 1.0: the reference and ten conformant ports, every profile green and tagged v1.0.0."
+  },
+  "callToAction": "Put your catalog in the cube"
+}
