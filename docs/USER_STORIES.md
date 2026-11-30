@@ -85,3 +85,22 @@ _Nothing recorded yet._
 | COR-T62 | 2026-11-27 | chore | open | Run build.ps1 -Profile All -Test on main; for any failing profile file a fix task (C# fixes follow the AGENTS.md bug policy) and fix it until all ten profiles pass | — |
 | COR-T63 | 2026-11-27 | chore | open | Set version 1.0.0 in Corobs.csproj, pyproject.toml, Cargo.toml, package.json, pom.xml, Project.toml, CMake, Gradle and Swift/Go equivalents; add CHANGELOG.md with the 1.0.0 entry | — |
 | COR-T64 | 2026-11-27 | chore | open | After the matrix is green and versions are 1.0.0, create and push annotated tag v1.0.0 on main and note it in README | — |
+| COR-T65 | 2026-11-27 | feature | wont-do | MS-16 check #3 (exists) fails: CHANGELOG.md with the 1.0.0 entry; all manifests at 1.0.0; tag v1.0.0 | portfolio reset: covered by the milestone's own tasks; the check passes when they are done (steward does not re-propose a declined check ticket) |
+| COR-T66 | 2026-11-29 | feature | closed | Replace the README-rendered GitHub Page with a marketing brochure (.github/brochure.json, shared Agency generator, MAT-T356) | f2655e0 |
+| COR-T67 | 2026-11-29 | chore | closed | README.md becomes the standard short pointer to the repo's MindAttic docs wiki page; its full content moves to docs/overview.md, the wiki front page (MAT-T355) | — |
+| COR-T68 | 2026-11-30 | feature | closed | The book implemented in C#: geometry, seeding, strings, converters, mining and bench, pure and deterministic | built: Corobs.Csharp (13cf299, 5d2862c) |
+| COR-T69 | 2026-11-30 | feature | closed | NCube statistics, point correlithm objects and seeded derivable random streams | built: Corobs.Csharp/Corobs Geometry, Seeding |
+| COR-T70 | 2026-11-30 | feature | closed | As a caller, I want mu, sigma, bits of proximity, probability and capacity for an N-cube, so that I can judge proximity against chance (Table II-1, Eq. III-H/J/Q) | built: Corobs.Geometry.NCube (13cf299) |
+| COR-T71 | 2026-11-30 | feature | closed | As a caller, I want point COs with distance, centroid and superposition, so that facts become tokens in the cube | built: Corobs.Geometry.Correlithm (13cf299) |
+| COR-T72 | 2026-11-30 | feature | closed | As a caller, I want one seed with Derive(label) child streams, so that a space rebuilds bit for bit on any machine | built: Corobs.Seeding.SeededPrng xoshiro256** (13cf299) |
+| COR-T73 | 2026-11-30 | feature | closed | String COs and the converters that move world data into the cube | built: Corobs.Strings, Corobs.Converters |
+| COR-T74 | 2026-11-30 | feature | closed | As a caller, I want line, ring and plane string COs built per the book, so that order, time and position become distance | built: Corobs.Strings.StringCo (13cf299) |
+| COR-T75 | 2026-11-30 | feature | closed | As a caller, I want cardinal, ordinal, continuous (wrapping) and planar converters with a midpoint for missing values, so that any fact maps to a point | built: Corobs.Converters (13cf299, f7205da) |
+| COR-T76 | 2026-11-30 | feature | closed | Patterns, rules, cues and the bench that measures them | built: Corobs.Mining, Corobs.Bench |
+| COR-T77 | 2026-11-30 | feature | closed | As a caller, I want PatternMiner to find groups far tighter than chance per ply, so that unwritten truths surface | built: Corobs.Mining.PatternMiner (13cf299, efc4fce) |
+| COR-T78 | 2026-11-30 | feature | closed | As a caller, I want RuleMiner to propose s.p >: t.q with support and Cue to rank members that miss a confirmed rule, so that a human reviews the best contradictions first | built: Corobs.Mining.RuleMiner, Cue (13cf299) |
+| COR-T79 | 2026-11-30 | feature | closed | As a caller, I want hold-out recall, reach and cascade yield over ids, so that I can compare this method with any other on the same ground truth | built: Corobs.Bench (13cf299, efc4fce) |
+| COR-T80 | 2026-11-30 | feature | closed | The laws that keep the core pristine, proven bug fixes and documented members | built: AGENTS.md, docs/BUGS.md |
+| COR-T81 | 2026-11-30 | feature | closed | Nine ports that reproduce the C# reference bit for bit, each with invariant, purity and conformance tests | built: COR-T9..T19 port commits |
+| COR-T82 | 2026-11-30 | feature | closed | Multi-language layout, build.ps1 profiles and conformance/vectors.json every port must reproduce | built: 5d2862c (COR-T9) |
+| COR-T83 | 2026-11-30 | feature | closed | Python, C++, Java, Rust, TypeScript, Go, Swift, Julia and Kotlin ports | built: ddca174, c791bd7, b38fa44, 30c2f4b, 62b0b55, 272008f, e5dfd43, 62d51a2, 70b1b0b |

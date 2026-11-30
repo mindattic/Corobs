@@ -34,13 +34,9 @@ mining over its own catalog.
 | 800 | COR-T56 Corobs 1.0 release | Versions, changelog and tag that freeze the behaviour | COR-T59 Version 1.0.0 everywhere (890; task COR-T63), COR-T60 Release tag (880; task COR-T64) |
 
 ## 5. Out of scope (not before this milestone)
-- Publishing to package registries (NuGet, PyPI, crates.io, npm, Maven Central, Swift/Julia/Go registries) —
-  the only consumer uses source; a registry release is a later decision.
-- More languages beyond the ten profiles — ten already cover every stack in the portfolio.
-- Extensions, tuning or product adapters (`Corobs.<Product>`) — by law they live in other repositories.
-- Capability beyond the book — Corobs implements the book and nothing more.
-- A cross-language CI test matrix — `build.ps1 -Profile All -Test` is the gate; CI can follow 1.0.
-- Open-ended bug sweeps — real bugs are filed one by one as fix tickets under LAW-4 when found.
+Nothing is deferred: MS-16 is the finished product (`docs/SPEC.md` §7). Everything the product will never do (registry
+publishing, more languages, extensions, capability beyond the book, a hosted CI matrix, open-ended bug sweeps) is
+listed with its reason in `docs/SPEC.md` §2.2 "Never in the product".
 
 ## 6. Current verified state
 - C# reference with NUnit tests, purity test and the COR-T4/COR-T5 bug invariants (13cf299, efc4fce, f7205da,
@@ -53,3 +49,4 @@ mining over its own catalog.
 ## 7. Decision record
 - 2026-11-27 — charter drafted from README/AGENTS/docs/tickets; Legion vote: Approve, 9/9 voters, plurality quorum reached, consensus 1.0; no dissent.
 - Triage: 42 open → done 40 (COR-T10..T17 and T20..T51, shipped in the port commits), duplicate 0, wont-do 1 (COR-T53 open-ended bughunt), kept 0; 4 new tasks (COR-T61..T64); COR-T54 was the triage job itself.
+- 2026-11-30 — MAT-T360 consolidation: 10 open → done 0, superseded 0, wont-do 0, kept 10; spec: built 24, active 4, next milestones 0 stories (MS-16 is the finished product). Built work recorded as epics COR-T68 and COR-T81.

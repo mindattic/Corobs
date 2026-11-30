@@ -148,6 +148,12 @@ redistributed here. Maintainers keep a private reference copy in a separate priv
 checked out at `book/` (git-ignored), so that every number in this library can be checked against
 the page it came from. Buy the book; cite the book.
 
+## Scope
+
+The complete product, every epic, feature and story built or still to build, is in [SPEC.md](SPEC.md). The current
+finish line, Corobs 1.0 (ten languages green and conformant, versions frozen at 1.0.0 and tagged), is in
+[RELEASE.md](RELEASE.md). That milestone is the finished product; after it the core changes only for proven bugs.
+
 ## House rules
 
 MindAttic house rules apply (see `AGENTS.md`): every change is a ticket; commits name the ticket;
