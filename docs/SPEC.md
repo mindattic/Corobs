@@ -10,6 +10,8 @@ status: living
 > in the tree. `docs/RELEASE.md` says which part of this the current milestone delivers.
 
 ## 1. Product definition
+**Place in the ecosystem:** A product library, not a platform concern: the pattern- and anomaly-mining engine IdiotProof uses (`docs/ECOSYSTEM.md` does not list it yet).
+
 Corobs is a pure, deterministic implementation of Dr. P. Nick Lawrence's *Correlithm Object Technology* (2004): a C#
 reference library plus bit-exact ports in nine other languages. It gives any catalog of things a geometry, finds
 patterns tighter than chance, proposes rules between subspaces and ranks the contradictions a human should read
@@ -110,17 +112,17 @@ Each port: full library, the book's invariant tests, a purity test and bit-exact
 
 ### E3. Full-matrix verification — COR-T55 — MS-16
 Every language proven green and conformant on main.
-#### F3.1 Vectors current — COR-T58 — MS-16
+#### F3.1 Conformance vectors current — COR-T58 — MS-16
 - **T Regenerate and diff vectors** — COR-T61 — MS-16
   As the owner, I want `build.ps1 -Profile Vectors` to produce no diff, so that the ports are checked against today's
   reference. Acceptance: given main, when the vectors are regenerated, then `conformance/vectors.json` is unchanged
   (or the change is committed with its reason).
-#### F3.2 Build matrix green — COR-T57 — MS-16
+#### F3.2 Every port builds and passes — COR-T57 — MS-16
 - **T Run full matrix and fix failures** — COR-T62 — MS-16
   As the owner, I want every profile built and passing on main, so that 1.0 freezes working code in all ten
   languages. Acceptance: given main, when `build.ps1 -Profile All -Test` runs, then all ten profiles pass.
 
-### E4. Corobs 1.0 release — COR-T56 — MS-16
+### E4. Polish and release 1.0 — COR-T56 — MS-16
 The polish-and-release epic: versions, changelog and tag that freeze the behaviour.
 #### F4.1 Version 1.0.0 everywhere — COR-T59 — MS-16
 - **T Bump all manifests to 1.0.0** — COR-T63 — MS-16
@@ -138,6 +140,7 @@ The polish-and-release epic: versions, changelog and tag that freeze the behavio
 - **Platforms:** .NET 9/10, Python ≥ 3.10, C++20, Java 17+, Rust, ES2022, Go, Swift, Julia, Kotlin/JVM.
 
 ## 6. Interfaces and dependencies
+- **Platform owners it relies on** (`docs/ECOSYSTEM.md`): none at runtime.
 - **Uses:** nothing at runtime. The book (private `Corobs-Book` repo at `book/`, git-ignored) is the specification.
 - **Used by:** IdiotProof.Evidence (ProjectReference to `Corobs.Csharp/Corobs`). Contract: the public API documented
   against the book, frozen at 1.0.0.
@@ -150,3 +153,4 @@ The polish-and-release epic: versions, changelog and tag that freeze the behavio
 | Date | Change to scope | Ticket |
 |---|---|---|
 | 2026-11-30 | Specification written from README, BIBLE, AGENTS.md, the code and the ticket history; built work recorded as epics COR-T68 and COR-T81; MS-16 is the finished product; registry publishing and a hosted CI matrix moved to Never (owner may reopen) | MAT-T396 |
+| 2026-11-30 | MAT-T462 source-to-sea pass: 3 renamed, 0 buckets, 3 requires added; place in the ecosystem and platform owners named | MAT-T467 |

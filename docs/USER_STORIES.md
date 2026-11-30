@@ -77,8 +77,8 @@ _Nothing recorded yet._
 | COR-T54 | 2026-11-27 | chore | closed | Portfolio reset (MAT-T324): release charter (docs/RELEASE.md, one milestone), bible, and triage of every open ticket into epic>feature>task for: Corobs | 702066c |
 | COR-T55 | 2026-11-27 | feature | open | Prove every language profile green and bit-for-bit conformant with the C# reference on main | — |
 | COR-T56 | 2026-11-27 | feature | open | Version 1.0.0 everywhere, changelog and tag that freeze the behaviour consumers rely on | — |
-| COR-T57 | 2026-11-27 | feature | open | Every build.ps1 profile builds and passes its tests on main | — |
-| COR-T58 | 2026-11-27 | feature | open | conformance/vectors.json matches what the reference generates today | — |
+| COR-T57 | 2026-11-27 | feature | open | Every language port builds and passes its tests on main | — |
+| COR-T58 | 2026-11-27 | feature | open | The conformance vectors match what the reference produces today | — |
 | COR-T59 | 2026-11-27 | feature | open | Reference and every port manifest at 1.0.0 with a changelog | — |
 | COR-T60 | 2026-11-27 | feature | open | Tag v1.0.0 on main once the matrix is green and versions are bumped | — |
 | COR-T61 | 2026-11-27 | chore | open | Run build.ps1 -Profile Vectors; confirm conformance/vectors.json has no diff, or commit the regenerated file and note why | — |
