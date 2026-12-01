@@ -153,4 +153,4 @@ The polish-and-release epic: versions, changelog and tag that freeze the behavio
 | Date | Change to scope | Ticket |
 |---|---|---|
 | 2026-11-30 | Specification written from README, BIBLE, AGENTS.md, the code and the ticket history; built work recorded as epics COR-T68 and COR-T81; MS-16 is the finished product; registry publishing and a hosted CI matrix moved to Never (owner may reopen) | MAT-T396 |
-| 2026-11-30 | MAT-T462 source-to-sea pass: 3 renamed, 0 buckets, 3 requires added; place in the ecosystem and platform owners named | MAT-T467 |
+| 2026-11-30 | MAT-T462 single-source pass: 3 renamed, 0 buckets, 3 requires added; place in the ecosystem and platform owners named | MAT-T467 |
