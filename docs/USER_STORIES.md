@@ -78,10 +78,10 @@ _Nothing recorded yet._
 | COR-T55 | 2026-11-27 | feature | open | Prove every language profile green and bit-for-bit conformant with the C# reference on main | — |
 | COR-T56 | 2026-11-27 | feature | open | Version 1.0.0 everywhere, changelog and tag that freeze the behaviour consumers rely on | — |
 | COR-T57 | 2026-11-27 | feature | open | Every language port builds and passes its tests on main | — |
-| COR-T58 | 2026-11-27 | feature | open | The conformance vectors match what the reference produces today | — |
+| COR-T58 | 2026-11-27 | feature | closed | The conformance vectors match what the reference produces today | children done |
 | COR-T59 | 2026-11-27 | feature | open | Reference and every port manifest at 1.0.0 with a changelog | — |
 | COR-T60 | 2026-11-27 | feature | open | Tag v1.0.0 on main once the matrix is green and versions are bumped | — |
-| COR-T61 | 2026-11-27 | chore | open | Run build.ps1 -Profile Vectors; confirm conformance/vectors.json has no diff, or commit the regenerated file and note why | — |
+| COR-T61 | 2026-11-27 | chore | closed | Run build.ps1 -Profile Vectors; confirm conformance/vectors.json has no diff, or commit the regenerated file and note why | — |
 | COR-T62 | 2026-11-27 | chore | open | Run build.ps1 -Profile All -Test on main; for any failing profile file a fix task (C# fixes follow the AGENTS.md bug policy) and fix it until all ten profiles pass | — |
 | COR-T63 | 2026-11-27 | chore | open | Set version 1.0.0 in Corobs.csproj, pyproject.toml, Cargo.toml, package.json, pom.xml, Project.toml, CMake, Gradle and Swift/Go equivalents; add CHANGELOG.md with the 1.0.0 entry | — |
 | COR-T64 | 2026-11-27 | chore | open | After the matrix is green and versions are 1.0.0, create and push annotated tag v1.0.0 on main and note it in README | — |
@@ -104,3 +104,6 @@ _Nothing recorded yet._
 | COR-T81 | 2026-11-30 | feature | closed | Nine ports that reproduce the C# reference bit for bit, each with invariant, purity and conformance tests | built: COR-T9..T19 port commits |
 | COR-T82 | 2026-11-30 | feature | closed | Multi-language layout, build.ps1 profiles and conformance/vectors.json every port must reproduce | built: 5d2862c (COR-T9) |
 | COR-T83 | 2026-11-30 | feature | closed | Python, C++, Java, Rust, TypeScript, Go, Swift, Julia and Kotlin ports | built: ddca174, c791bd7, b38fa44, 30c2f4b, 62b0b55, 272008f, e5dfd43, 62d51a2, 70b1b0b |
+| COR-T84 | 2026-12-03 | chore | open | Commit the regenerated docs/USER_STORIES.md before the workspace reset (MAT-T541) | — |
+| COR-T85 | 2026-12-03 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
+| COR-T86 | 2026-12-03 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
