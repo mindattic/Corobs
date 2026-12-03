@@ -104,6 +104,6 @@ _Nothing recorded yet._
 | COR-T81 | 2026-11-30 | feature | closed | Nine ports that reproduce the C# reference bit for bit, each with invariant, purity and conformance tests | built: COR-T9..T19 port commits |
 | COR-T82 | 2026-11-30 | feature | closed | Multi-language layout, build.ps1 profiles and conformance/vectors.json every port must reproduce | built: 5d2862c (COR-T9) |
 | COR-T83 | 2026-11-30 | feature | closed | Python, C++, Java, Rust, TypeScript, Go, Swift, Julia and Kotlin ports | built: ddca174, c791bd7, b38fa44, 30c2f4b, 62b0b55, 272008f, e5dfd43, 62d51a2, 70b1b0b |
-| COR-T84 | 2026-12-03 | chore | open | Commit the regenerated docs/USER_STORIES.md before the workspace reset (MAT-T541) | — |
+| COR-T84 | 2026-12-03 | chore | closed | Commit the regenerated docs/USER_STORIES.md before the workspace reset (MAT-T541) | 028514d |
 | COR-T85 | 2026-12-03 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
-| COR-T86 | 2026-12-03 | chore | open | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | — |
+| COR-T86 | 2026-12-03 | chore | closed | Where a non-epic ticket filed without a parent is seated and flagged, so none enters the plan unseated; move its children to where they really belong | children done |
